@@ -1,0 +1,12 @@
+{
+     "files.exclude": {
+    //"**/node_modules": true,
+    ".editorconfig": true,
+    ".gitignore": true,
+    "tsconfig.**": true,
+    "package-lock.json": true,
+    "eslint.config.mjs": true,
+    "next-env.d.ts": true,
+    ".next": true
+  }
+}
